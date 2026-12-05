@@ -1,4 +1,4 @@
 # Git-demo
 first git repository
 <br>
-Author-Souparnika Ganesh.
+Author-Souparnika Ganesh.(qspiders)
